@@ -1,0 +1,10 @@
+{
+  "success": {
+    "status": "success",
+    "message": "Request completed successfully"
+  },
+  "error": {
+    "status": "error",
+    "message": "Request failed"
+  }
+}
